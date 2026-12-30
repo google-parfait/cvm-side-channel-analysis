@@ -21,6 +21,7 @@ Note that we may include non-oblivious counterparts as baselines for comparison.
 | Directory     | Crate                  | Contents                                                                                                 |
 | ------------- | ---------------------- | -------------------------------------------------------------------------------------------------------- |
 | `primitives/` | `oblivious_primitives` | Constant-time comparison (`ct_eq`, `ct_lt`, `ct_ge`), selection (`ct_select`), bitonic sort, declassify  |
+| `dp_noise/`   | `dp_noise`             | Calibration of truncated discrete Laplace noise and a release threshold for counts under **replacement** DP (one item per user), plus a constant-time sampler |
 
 ## Building and testing
 
