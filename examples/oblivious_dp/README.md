@@ -22,7 +22,7 @@ Note that we may include non-oblivious counterparts as baselines for comparison.
 | ------------- | ---------------------- | -------------------------------------------------------------------------------------------------------- |
 | `primitives/` | `oblivious_primitives` | Constant-time comparison (`ct_eq`, `ct_lt`, `ct_ge`), selection (`ct_select`), bitonic sort, declassify  |
 | `dp_noise/`   | `dp_noise`             | Calibration of truncated discrete Laplace noise and a release threshold for counts under **replacement** DP (one item per user), plus a constant-time sampler |
-| `histograms/` | `dp_histograms`        | Differentially private histogram of short byte strings: non-oblivious `HashHistogram` baseline |
+| `histograms/` | `dp_histograms`        | Differentially private histograms of short byte strings: data-oblivious `ObliviousHistogram` and non-oblivious `HashHistogram` baseline |
 
 ## Building and testing
 

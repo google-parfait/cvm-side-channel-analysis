@@ -22,6 +22,7 @@ rust_library(
         "hash_histogram.rs",
         "item.rs",
         "lib.rs",
+        "oblivious_histogram.rs",
     ],
     edition = "2024",
     deps = [

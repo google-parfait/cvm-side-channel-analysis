@@ -23,9 +23,11 @@
 
 pub mod hash_histogram;
 pub mod item;
+pub mod oblivious_histogram;
 
 pub use hash_histogram::HashHistogram;
 pub use item::{Item, ITEM_CAPACITY};
+pub use oblivious_histogram::ObliviousHistogram;
 
 use dp_noise::{calibrate, Calibration, DLapSampler, DpParams, DpParamsError};
 use rand::rngs::SysRng;
