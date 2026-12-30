@@ -12,7 +12,7 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-load("@rules_rust//rust:defs.bzl", "rust_library", "rust_test")
+load("@rules_rust//rust:defs.bzl", "rust_binary", "rust_library", "rust_test")
 
 package(default_visibility = ["//visibility:public"])
 
@@ -38,4 +38,13 @@ rust_test(
     size = "small",
     crate = ":dp_histograms",
     edition = "2024",
+)
+
+# Drives a histogram on secret inputs for the BINSEC constant-time check in
+# ct_check/.
+rust_binary(
+    name = "ct_harness",
+    srcs = ["ct_harness.rs"],
+    edition = "2024",
+    deps = [":dp_histograms"],
 )
