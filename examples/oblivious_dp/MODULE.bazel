@@ -29,5 +29,13 @@ crate.spec(
     package = "cmov",
     version = "0.5",
 )
+crate.spec(
+    package = "rand",
+    version = "0.10",
+)
+crate.spec(
+    package = "rand_chacha",
+    version = "0.10",
+)
 crate.from_specs(name = "crates")
 use_repo(crate, "crates")
